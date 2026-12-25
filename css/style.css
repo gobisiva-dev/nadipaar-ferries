@@ -128,3 +128,5 @@ table.fares { width: 100%; border-collapse: collapse; background: #fff; }
   nav .menu.is-open { display: flex; }
   .menu a { padding: .6rem 0; }
 }
+
+.page { overflow-x: clip; }

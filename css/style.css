@@ -84,7 +84,7 @@ h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.2; margin: 1rem 0 .5r
 .notice { background: #fff; border-left: 6px solid var(--coral); border-radius: 10px; padding: .5rem 1.25rem; margin: 1.5rem 0; }
 
 /* Timetable */
-.table-wrap { overflow-x: auto; }
+.table-scroll { overflow-x: auto; }
 table.timetable { min-width: 640px; width: 100%; border-collapse: collapse; background: #fff; font-variant-numeric: tabular-nums; }
 .timetable caption { text-align: left; color: var(--muted); padding: .5rem 0; }
 .timetable th, .timetable td { padding: .45rem .6rem; text-align: left; border-bottom: 1px solid var(--line); }
